@@ -2,22 +2,22 @@
 
 An unofficial PlayStation Vita port of iOS **DoDonPachi Resurrection HD** (DoDonPachi Dai-Fukkatsu, CAVE, version 1.0.0).
 
-The port runs the original iOS game code on the Vita through a custom loader that recreates the parts of iOS the game needs. You can play in landscape (YOKO) with physical buttons and side wallpapers, or in portrait (TATE) with the touch screen or with buttons. It adds an options menu, separate records for every difficulty, an optional Unlock All, the arcade's slowdown and bullet limit, a Hyper button, and support for the soundtracks of the PC games from your own copy.
+The port runs the original iOS game code on the Vita through a custom loader that recreates the parts of iOS the game needs. You can play in landscape (YOKO) with physical buttons and side wallpapers, or in portrait (TATE) with the touch screen or with buttons. It adds an options menu, separate records for every difficulty, an optional Unlock All, the arcade's slowdown and bullet limit, and support for the soundtracks of the PC games.
 
 > This project contains **no game files** and **no music**. You need your own copy of the iOS game.
 
 ## Features
 
-* **Full game:** Arcade Mode with both loops, the hidden route, Taisabachi, Hibachi and the endings; Smartphone Mode; Arcade Practice, Tutorial, History and Local Score; the three ships and their styles; the three difficulties (Novice, Normal and Hard).
+* **Full game:** Arcade Mode with both loops, the hidden route, Taisabachi, and Hibachi; Smartphone Mode with Hibachi as playable ship; Practi mode; the three ships and their styles; the three difficulties (Novice, Normal and Hard).
 * **60 FPS.** During gameplay the CPU runs at **444 MHz** and the GPU at 222 MHz, without any overclocking plugin. Menus run at 333 MHz and go up to 444 MHz while they need it.
 * **YOKO (Landscape):**
 
-  * Physical controls that move each ship at the arcade game's own speed, and a button for the Hyper.
+  * Physical controls that move each ship at the arcade game's own speed.
   * The playfield fills the screen height during play.
   * **Side wallpapers that change with the stage and the last bosses**, in three styles, plus seven for the menus.
 * **TATE (Portrait):** turn the Vita either way (SELECT + L) and play with the touch screen, or with buttons: the Vita's stick and d-pad turn with the screen, and a Bluetooth controller works held upright. A portrait bezel is shown above and below the game.
-* **The ship follows your finger 1:1**, with any screen size of the game's options, as in the iPad version. (In the iPhone version the ship moves up to 1.33 times as far as the finger.)
-* **Options Menu** (press SELECT): assign the six actions to any of × ○ □ △ L R, and change [GRAPHICS, WAIT CONTROL, DENSITY, MUSIC, WALLPAPER, OPERATOR and UNLOCK ALL](#options-menu).
+* **The ship follows your finger 1:1**, with any screen size of the game's options, as in the iPad version.
+* **Options Menu** (press SELECT): assign the six actions to any of × ○ □ △ L R, and change [graphics, wait control, density, music, wallpaper, operator and unlock all](#options-menu).
 * **Local Score by difficulty**, showing how far each run got ([see below](#local-score)).
 * **Touch screen always works.** The on-screen touch buttons hide while you use the physical ones and come back when you touch the screen.
 * **Screenshots:** **L + R + SELECT** saves a PNG to `ux0:data/daifukkatsu/shots/`.
@@ -42,7 +42,6 @@ Default buttons. All of them except START and SELECT can be changed in the optio
 |SELECT + L|Screen: YOKO → TATE 1 → TATE 2|
 |SELECT + △|TATE: turn the Vita's stick and d-pad with the screen, or not (see below)|
 |L + R + SELECT|Screenshot|
-|START + SELECT|Save and exit|
 
 |Screen|Buttons|
 |-|-|
@@ -54,8 +53,8 @@ Default buttons. All of them except START and SELECT can be changed in the optio
 |Questions|○: No.|
 |"Continue?"|START: Yes.|
 
-* **Hyper:** it follows the game's own option. In Manual it comes out with L; in Auto the game uses it by itself.
-* **Smartphone Mode:** when the Hyper cannon keeps the ship still, turn either stick around, as you would with the finger on the iPhone. Three whole turns fire it.
+* **Hyper:** it follows the game's own option. In Manual it comes out with L; in Auto (default option) the game uses it by itself.
+* **Smartphone Mode:** when the Hyper keeps the ship still, turn either stick around, as you would with the finger on the iPhone. Rotate (spin) the ship to charge the Hyper Cannon.
 * **Type B:** with buttons, its shots slant as in the arcade: by the direction you hold, also against the edge of the screen, and up to 45 degrees. With the finger they slant as on the iPhone.
 * **TATE 1:** the Vita is turned right, with the d-pad on top. **TATE 2:** the Vita is turned left. Move the ship by dragging anywhere on the screen, or with buttons:
 
@@ -66,7 +65,7 @@ Default buttons. All of them except START and SELECT can be changed in the optio
 
 ## Options Menu
 
-Press and release SELECT alone. Up / down: choose a row. ×: assign a button (the action that had it takes the old one). Left / right: change a setting. ○: back. **Default Setting** restores the defaults. The menu does not open during "Continue?".
+Press and release SELECT. Up / down: choose a row. ×: assign a button (the action that had it takes the old one). Left / right: change a setting. ○: back. **Default Setting** restores the defaults. The menu does not open during "Continue?".
 
 ### GRAPHICS
 
@@ -136,7 +135,7 @@ Only the soundtracks found on your memory card are offered. They replace the mus
 * The table starts empty: the port does not read the records of the iOS game's own save.
 * To erase all the records at once, close the game and delete `records.dat`. Your progress and options are not affected.
 
-## Second loop
+## Second Loop
 
 The conditions are the ones of the iOS game, always **without a continue**:
 
@@ -184,7 +183,7 @@ ux0:data/daifukkatsu/
 
 If something goes wrong, the error is shown on screen and saved in `ux0:data/daifukkatsu/log.txt`.
 
-## PC music (optional)
+## PC Music (Optional)
 
 The files come from your own copy of the PC games on Steam: **DoDonPachi Resurrection** (it includes Black Label) and **DoDonPachi Resurrection Reignite**.
 
@@ -228,7 +227,7 @@ REIGNITE
 * Optional with REIGNITE: `m14.bin` and `m14_2.bin` of the same folder (29 MB), for the second half of Stage 5.
 * The soundtrack albums sold separately are different files and do not work.
 
-## SD graphics (optional)
+## SD Graphics (Optional)
 
 You need your own decrypted copy of **DoDonPachi Resurrection 1.1.7 for iOS**, the SD version. From its `DoDonPachiR.app/` folder, copy these 42 files (80 MB) to `ux0:data/daifukkatsu/app_sd/`:
 
@@ -244,7 +243,7 @@ data0308.bin   data0309.bin
 
 The next launch prepares them once (`cache_sd/`, about 85 MB). After that you can delete `app_sd/`. Then choose **SD** in **GRAPHICS**.
 
-## Custom bezels (optional)
+## Custom Bezels (Optional)
 
 The bezels are included in the VPK. To use your own artwork, place a PNG with the same name in `ux0:data/daifukkatsu/`; it takes priority over the built-in one.
 
