@@ -1,5 +1,7 @@
 # DoDonPachi Resurrection for PlayStation Vita
 
+<img width="2975" height="2844" alt="Github 1" src="https://github.com/user-attachments/assets/a668e73e-af05-4c47-8ae8-f72b85899edf" />
+
 An unofficial PlayStation Vita port of iOS **DoDonPachi Resurrection HD** (DoDonPachi Dai-Fukkatsu, CAVE, version 1.0.0).
 
 The port runs the original iOS game code on the Vita through a custom loader that recreates the parts of iOS the game needs. You can play in landscape (YOKO) with physical buttons and side wallpapers, or in portrait (TATE) with the touch screen or with buttons. It adds an options menu, separate records for every difficulty, an optional Unlock All, the arcade's slowdown and bullet limit, and support for the soundtracks of the PC games.
@@ -7,6 +9,12 @@ The port runs the original iOS game code on the Vita through a custom loader tha
 > This project contains **no game files** and **no music**. You need your own copy of the iOS game.
 
 ## Features
+
+<p align="center">
+  <img width="255" alt="shot_009" src="https://github.com/user-attachments/assets/15f6993d-3704-4998-8aad-d5288ce214c8" />
+  <img width="255" alt="shot_000" src="https://github.com/user-attachments/assets/ee59176d-a1b6-4f58-93f4-76600abef872" />
+  <img width="255" alt="shot_015" src="https://github.com/user-attachments/assets/5983bf0e-20ac-4c9a-bfa7-c56c3ffaaa69" />
+</p>
 
 * **Full game:** Arcade Mode with both loops, the hidden route, Taisabachi, and Hibachi; Smartphone Mode with Hibachi as playable ship; Practice mode; the three ships and their styles; the three difficulties (Novice, Normal and Hard).
 * **60 FPS.** During gameplay the CPU runs at **444 MHz** and the GPU at 222 MHz, without any overclocking plugin. Menus run at 333 MHz and go up to 444 MHz while they need it.
@@ -24,6 +32,8 @@ The port runs the original iOS game code on the Vita through a custom loader tha
 * **LiveArea Manual:** 32 pages in English.
 
 ## Controls
+
+<img width="4096" height="2732" alt="IMG_20261230_135308" src="https://github.com/user-attachments/assets/1d5038dd-d5cb-43c4-abf2-ff2735db4657" />
 
 Default buttons. All of them except START and SELECT can be changed in the options menu.
 
@@ -65,6 +75,8 @@ Default buttons. All of them except START and SELECT can be changed in the optio
 
 ## Options Menu
 
+<img width="960" height="544" alt="shot_016" src="https://github.com/user-attachments/assets/28e06c16-fef9-4d88-bb87-0c61fcab1721" />
+
 Press and release SELECT. Up / down: choose a row. ×: assign a button (the action that had it takes the old one). Left / right: change a setting. ○: back. **Default Setting** restores the defaults. The menu does not open during "Continue?".
 
 ### GRAPHICS
@@ -86,6 +98,8 @@ It can be changed at any time and takes some seconds.
 ON brings back two things that the HD version lacks: the slowdown when there is too much on the screen, calculated with the formula of arcade version 1.5, and the slow motion when a boss or mid-boss is destroyed and in a few other scenes. The sound goes on at its normal speed.
 
 ### DENSITY
+
+<img width="960" height="544" alt="shot_006" src="https://github.com/user-attachments/assets/7ac9706c-f339-46ff-8ab1-cd6d2b0a8838" />
 
 |Setting|Bullets at the same time|
 |-|-|
@@ -110,6 +124,8 @@ Only the soundtracks found on your memory card are offered. They replace the mus
 
 ### WALLPAPER
 
+<img width="3072" height="2761" alt="IMG_20261230_134942" src="https://github.com/user-attachments/assets/d905b244-0a50-4607-86f3-80656fd4729f" />
+
 |Setting|Side wallpapers|
 |-|-|
 |**RESURRECTION**|One for each stage and for each of the two last bosses. Default.|
@@ -126,6 +142,8 @@ Only the soundtracks found on your memory card are offered. They replace the mus
 * Your save data is **never changed** by this option: turn it **OFF** and your real progress comes back.
 
 ## Local Score
+
+<img width="960" height="544" alt="shot_004" src="https://github.com/user-attachments/assets/a36fdc70-86a8-4c46-922d-60c92c8727c2" />
 
 * Records are kept **separately for every difficulty, ship and style**. In Arcade Mode there is also a separate set for each DENSITY. They are saved in `ux0:data/daifukkatsu/Documents/records.dat`.
 * **L / R** change the difficulty; the title shows which one you are looking at. In Arcade Mode, **△** changes the density: the dot in the title is **white for IPHONE and red for ARCADE**.
@@ -156,6 +174,13 @@ The conditions are the ones of the iOS game, always **without a continue**:
   * The port checks this on first launch and tells you if your copy is encrypted or a different version.
 
 ## Installation
+
+<p align="center">
+<img width="3072" height="3823" alt="IMG_20261230_134739" src="https://github.com/user-attachments/assets/84cdef3b-4d5e-4159-8131-baf9693e6133" />
+  </a>
+  <br>
+  <em>If you can't beat Hibachi, then BEE Hibachi.</em>
+</p>
 
 No PC tools are needed: the port prepares the game files by itself on the first launch.
 
@@ -253,6 +278,14 @@ The bezels are included in the VPK. To use your own artwork, place a PNG with th
 * `bezel_vertical.png`: TATE. 544×960 (portrait). Only the top and bottom 72 px are shown.
 
 ## How the port works
+
+<p align="center">
+  <a href="https://www.youtube.com/watch?v=NOw39xFyBHQ">
+    <img width="640" alt="Watch Gameplay Video on YouTube" src="https://github.com/user-attachments/assets/e78d96de-d43e-4404-b33e-72f4e5683513" />
+  </a>
+  <br>
+  <em>Click the image above to watch 60 FPS gameplay on YouTube</em>
+</p>
 
 DoDonPachi Resurrection HD for iOS is an ARMv7 program that uses Objective-C, OpenGL ES 1.1, OpenAL and UIKit. The Vita has the same CPU architecture (32-bit ARMv7), so the original machine code runs natively. The port rebuilds the environment around it.
 
