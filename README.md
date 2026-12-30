@@ -8,7 +8,7 @@ The port runs the original iOS game code on the Vita through a custom loader tha
 
 ## Features
 
-* **Full game:** Arcade Mode with both loops, the hidden route, Taisabachi, and Hibachi; Smartphone Mode with Hibachi as playable ship; Practi mode; the three ships and their styles; the three difficulties (Novice, Normal and Hard).
+* **Full game:** Arcade Mode with both loops, the hidden route, Taisabachi, and Hibachi; Smartphone Mode with Hibachi as playable ship; Practice mode; the three ships and their styles; the three difficulties (Novice, Normal and Hard).
 * **60 FPS.** During gameplay the CPU runs at **444 MHz** and the GPU at 222 MHz, without any overclocking plugin. Menus run at 333 MHz and go up to 444 MHz while they need it.
 * **YOKO (Landscape):**
 
