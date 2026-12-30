@@ -1,4 +1,4 @@
-# DoDonPachi Resurrection for PlayStation Vita
+# Dodonpachi Resurrection for PlayStation Vita
 
 <img width="2975" height="2844" alt="Github 1" src="https://github.com/user-attachments/assets/a668e73e-af05-4c47-8ae8-f72b85899edf" />
 
