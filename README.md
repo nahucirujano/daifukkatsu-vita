@@ -2,7 +2,7 @@
 
 <img width="2975" height="2844" alt="Github 1" src="https://github.com/user-attachments/assets/a668e73e-af05-4c47-8ae8-f72b85899edf" />
 
-An unofficial PlayStation Vita port of iOS **Dodonpachi Resurrection HD** (Dodonpachi Dai-Fukkatsu, CAVE, version 1.0.0).
+An unofficial PlayStation Vita port of iOS **Dodonpachi Resurrection HD** (Dodonpachi Daifukkatsu, CAVE, version 1.0.0).
 
 The port runs the original iOS game code on the Vita through a custom loader that recreates the parts of iOS the game needs. You can play in landscape (YOKO) with physical buttons and side wallpapers, or in portrait (TATE) with the touch screen or with buttons. It adds an options menu, separate records for every difficulty, an optional Unlock All, the arcade's slowdown and bullet limit, and support for the soundtracks of the PC games.
 
