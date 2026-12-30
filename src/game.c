@@ -262,8 +262,8 @@ static int control(void) { return g_base ? G32(A_CONTROL) : -1; }
 extern int pad_run_active(void), pad_in_play(void);
 // ---------------- saving ----------------
 // On the iPhone the save is written when the player leaves the game (Home button: -[EAGLView backupResource], which calls
-// _saveload_saveData at 0x16354). Here also: at the end of a run, two seconds after the last touch in the menus (options), when
-// the Vita goes to sleep and on START + SELECT. Never before the game has loaded its own save.
+// _saveload_saveData at 0x16354). Here also: at the end of a run, two seconds after the last touch in the menus (options), and when
+// the Vita goes to sleep. Never before the game has loaded its own save.
 #define A_SAVE_FN   0x16354
 #define A_SAVELOAD  0x3e8480    // the saveload object
 #define A_SAV_OFF   0x3b61b0    // offset of its variable "sav" (the savedata object)

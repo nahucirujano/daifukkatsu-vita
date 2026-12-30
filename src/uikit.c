@@ -391,7 +391,7 @@ IMPL static void Obj_performOnMain(id self, SEL c, SEL s, id arg, int wait) {
 
 void runloop_run(void) {
   g_main_thread = sceKernelGetThreadId();
-  dslog("main loop: timers and CADisplayLink active. START+SELECT to exit.");
+  dslog("main loop: timers and CADisplayLink active");
   // Measures what runs on the main thread OUTSIDE drawView: (timers, cross-thread notices,
   // layout, controller). In menus there were 48–56 FPS windows with drawView: always <=16.7 ms: the time was spent
   // outside drawView:. Every 5 s: total and maximum per part, and the slowest timer (verbose builds only).
@@ -536,8 +536,6 @@ void runloop_run(void) {
         }
         st_tm = st_tm_mx = st_post = st_post_mx = st_lay = st_in = st_in_mx = 0; st_slow = 0; st_slow_us = 0; st_last = now;
       } }
-    SceCtrlData pad; sceCtrlPeekBufferPositive(0, &pad, 1);
-    if ((pad.buttons & (SCE_CTRL_START | SCE_CTRL_SELECT)) == (SCE_CTRL_START | SCE_CTRL_SELECT)) { dslog("exit requested (START+SELECT)"); { void game_save(const char *); game_save("exit"); } dslog_flush(); sceKernelExitProcess(0); }
     if (!drew) sceKernelDelayThread(4000);
   }
 }
